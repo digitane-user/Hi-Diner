@@ -1,0 +1,123 @@
+h1 {
+  color: red;
+  text-align: center;
+}
+
+.time {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 32px;
+}
+
+.time > div {
+  min-width: 260px;
+}
+
+.time h3 {
+  margin-top: 0;
+}
+
+.time img {
+  width: 300px;
+  max-width: 40vw;
+}
+
+.wait-info {
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.wait-info__label,
+.wait-info__count,
+.wait-info__value,
+.wait-info__status {
+  margin: 0 0 8px;
+}
+
+.wait-info__count {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.wait-info__value {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.wait-count-controls button,
+.google-sign-in,
+.google-sign-out {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.wait-count-form {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.wait-count-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.wait-count-controls input {
+  width: 90px;
+  padding: 8px;
+}
+
+.admin-update-status {
+  min-height: 1.25em;
+  margin: 0;
+}
+
+.admin-page {
+  max-width: 640px;
+  margin: 32px auto;
+  padding: 0 16px;
+}
+
+.admin-page-panel {
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.allow-email-form {
+  display: grid;
+  gap: 8px;
+}
+
+.allowed-email-list {
+  padding-left: 20px;
+}
+
+.allowed-email-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .time {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .time > div {
+    width: min(100%, 360px);
+  }
+
+  .time img {
+    max-width: 100%;
+  }
+}

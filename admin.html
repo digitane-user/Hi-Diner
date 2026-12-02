@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>管理者 - 許可メール設定</title>
+  <script type="module" src="admin.js"></script>
+</head>
+<body>
+  <h1>管理者設定</h1>
+  <main class="admin-page">
+    <p><a href="index.html">待ち時間ページへ戻る</a></p>
+    <p class="setup-message" role="status" aria-live="polite"></p>
+    <button class="google-sign-out" type="button" hidden>ログアウト</button>
+    <section class="admin-page-panel" hidden>
+      <p class="signed-in-email"></p>
+      <form class="allow-email-form">
+        <label for="allow-email">追加するメールアドレス</label>
+        <div class="wait-count-controls">
+          <input id="allow-email" name="email" type="email" autocomplete="email" required>
+          <button type="submit">追加</button>
+        </div>
+      </form>
+      <p class="admin-update-status" role="status" aria-live="polite"></p>
+      <h2>ログインを許可しているメールアドレス</h2>
+      <ul class="allowed-email-list"></ul>
+    </section>
+  </main>
+</body>
+</html>
